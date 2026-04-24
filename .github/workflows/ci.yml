@@ -13,8 +13,8 @@ jobs:
         uses: appleboy/ssh-action@v1.0.3
         with:
           host: ${{ secrets.SECRETS_EC2_HOST }}
-          username: ${{ secrets.SECRETS_EC2_USER }}
-          key: ${{ secrets.SECRETS_EC2_SSH_KEY }}
+          username: ${{ secrets.SECRET_EC2_USER }}
+          key: ${{ secrets.SECRET_EC2_SSH_KEY }}
           script: |
             echo "🚀 Deploying Frontend..."
             cd ~/Frontend
